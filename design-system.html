@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Longitude 7 — Design System</title>
+<meta name="description" content="The Longitude 7 design system: brand, tokens, type, color, components and motion." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="./assets/css/design-system.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A1428'/%3E%3Ctext x='50%25' y='58%25' font-family='Georgia,serif' font-size='18' fill='%23F6F3EC' text-anchor='middle'%3EL7%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+<header class="l7-nav">
+  <div class="l7-container l7-nav__inner">
+    <a href="./index.html" class="l7-wordmark" aria-label="Longitude 7 — home">
+      <span>Longitude</span><span class="l7-wordmark__numeral">7</span>
+    </a>
+    <nav aria-label="Design system sections">
+      <ul class="l7-nav__links">
+        <li><a class="l7-nav__link" href="#brand">Brand</a></li>
+        <li><a class="l7-nav__link" href="#color">Color</a></li>
+        <li><a class="l7-nav__link" href="#type">Type</a></li>
+        <li><a class="l7-nav__link" href="#space">Spacing</a></li>
+        <li><a class="l7-nav__link" href="#components">Components</a></li>
+        <li><a class="l7-nav__link" href="#motion">Motion</a></li>
+        <li><a class="l7-nav__link" href="#voice">Voice</a></li>
+      </ul>
+    </nav>
+    <a href="./index.html" class="l7-mono" style="letter-spacing:.18em;text-transform:uppercase;color:var(--l7-navy-500);">← Site</a>
+  </div>
+</header>
+
+<main class="ds-shell">
+
+  <!-- ─── DS Hero ─── -->
+  <section class="ds-hero">
+    <div class="l7-container">
+      <p class="l7-eyebrow l7-reveal">The Longitude 7 Design System · v1.0</p>
+      <h1 class="l7-h1 l7-reveal" style="max-width:22ch;margin-top:1.25rem;">
+        A measured grammar for a maison defined by what it leaves out.
+      </h1>
+      <p class="l7-lede l7-reveal" style="margin-top:1.5rem;max-width:60ch;">
+        These pages document the brand foundations of Longitude 7 — every token, type ramp,
+        component and motion curve used across our digital and printed surfaces.
+      </p>
+      <div class="ds-hero__meta l7-reveal">
+        <span>Version · 1.0.0</span>
+        <span>Last revised · 2026-05</span>
+        <span>Custodian · Atelier L7</span>
+        <span>Coverage · Web · Print · Editorial</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── 01 · Brand ─── -->
+  <section id="brand" class="ds-section">
+    <div class="l7-container">
+      <header class="ds-section__head l7-reveal">
+        <div>
+          <p class="ds-section__index">01 / Brand</p>
+        </div>
+        <div>
+          <h2 class="ds-section__title">Brand foundations.</h2>
+          <p class="ds-section__desc">
+            Longitude 7 is a maison of contemporary haute horlogerie, addressing the
+            ultra-high collector and UHNWI client. The brand reads as restrained,
+            cartographic and quietly Swiss — never ostentatious.
+          </p>
+        </div>
+      </header>
+
+      <p class="ds-subhead">Wordmark</p>
+      <div class="ds-preview" style="background:var(--l7-bone-soft);">
+        <div class="l7-wordmark" style="font-size:2.4rem;">
+          <span>Longitude</span><span class="l7-wordmark__numeral">7</span>
+        </div>
+      </div>
+      <div class="ds-preview ds-preview--dark" style="margin-top:.75rem;">
+        <div class="l7-wordmark" style="font-size:2.4rem;color:var(--l7-bone);">
+          <span>Longitude</span><span class="l7-wordmark__numeral" style="color:var(--l7-platinum);">7</span>
+        </div>
+      </div>
+
+      <p class="ds-subhead">Brand principles</p>
+      <div class="ds-principles">
+        <article class="ds-principle l7-reveal">
+          <span class="ds-principle__num">P · 01</span>
+          <h4>Quiet by intent.</h4>
+          <p>Restraint is the signature. We treat negative space as a material, and the
+          loudest element on any page is meaning, not ornament.</p>
+        </article>
+        <article class="ds-principle l7-reveal">
+          <span class="ds-principle__num">P · 02</span>
+          <h4>Cartographic precision.</h4>
+          <p>Coordinates, references and numerals appear with the rigour of an
+          instrument. Numbers are typeset, not decorated.</p>
+        </article>
+        <article class="ds-principle l7-reveal">
+          <span class="ds-principle__num">P · 03</span>
+          <h4>Object before image.</h4>
+          <p>The watch is the protagonist. Photography, illustration and lighting
+          serve the object — they never compete with it.</p>
+        </article>
+        <article class="ds-principle l7-reveal">
+          <span class="ds-principle__num">P · 04</span>
+          <h4>Confidential, not aloof.</h4>
+          <p>Our client is private but welcomed. Copy is warm where it can be human
+          and exact where it must be.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── 02 · Color ─── -->
+  <section id="color" class="ds-section">
+    <div class="l7-container">
+      <header class="ds-section__head l7-reveal">
+        <div><p class="ds-section__index">02 / Color</p></div>
+        <div>
+          <h2 class="ds-section__title">Color.</h2>
+          <p class="ds-section__desc">
+            A palette anchored in navy and ink — the brand's signature. Bone is the
+            primary canvas for editorial surfaces; platinum and gilt accents are reserved
+            for moments of emphasis. All values exist as CSS custom properties prefixed
+            <code class="l7-mono">--l7-</code>.
+          </p>
+        </div>
+      </header>
+
+      <p class="ds-subhead">Signature — Navy</p>
+      <div class="ds-swatches">
+        <article class="ds-swatch"><div class="ds-swatch__color" style="background:#0A1428"></div><div class="ds-swatch__body"><p class="ds-swatch__name">Ink</p><p class="ds-swatch__hex">#0A1428</p><span class="ds-swatch__role">Primary text · Anchor</span></div></article>
+        <article class="ds-swatch"><div class="ds-swatch__color" style="background:#0E1B36"></div><div class="ds-swatch__body"><p class="ds-swatch__name">Navy 900</p><p class="ds-swatch__hex">#0E1B36</p><span class="ds-swatch__role">Inverse surface</span></div></article>
+        <article class="ds-swatch"><div class="ds-swatch__color" style="background:#14264A"></div><div class="ds-swatch__body"><p class="ds-swatch__name">Navy 800</p><p class="ds-swatch__hex">#14264A</p><span class="ds-swatch__role">Display fields</span></div></article>
+        <article class="ds-swatch"><div class="ds-swatch__color" style="background:#1B335F"></div><div class="ds-swatch__body"><p class="ds-swatch__name">Navy 700</p><p class="ds-swatch__hex">#1B335F</p><span class="ds-swatch__role">Hover · Pressed</span></div></article>
+        <article class="ds-swatch"><div class="ds-swatch__color" style="background:#2E4F8E"></div><div class="ds-swatch__body"><p class="ds-swatch__name">Navy 500</p><p class="ds-swatch__hex">#2E4F8E</p><span class="ds-swatch__role">Brand · Accent</span></div></article>
+        <article class="ds-swatch"><div class="ds-swatch__color" style="background:#7B95C3"></div><div class="ds-swatch__body"><p class="ds-swatch__name">Navy 300</p><p class="ds-swatch__hex">#7B95C3</p><span class="ds-swatch__role">Secondary type</span></div></article>
+        <article class="ds-swatch"><div class="ds-swatch__color" style="background:#DCE4F0"></div><div class="ds-swatch__body"><p class="ds-swatch__name">Navy 100</p><p class="ds-swatch__hex">#DCE4F0</p><span class="ds-swatch__role">Subtle background</span></div></article>
+        <article class="ds-swatch"><div class="ds-swatch__color" style="background:#EEF2F8"></div><div class="ds-swatch__body"><p class="ds-swatch__name">Navy 050</p><p class="ds-swatch__hex">#EEF2F8</p><span class="ds-swatch__role">Card field · Light</span></div></article>
+      </div>
+
+      <p class="ds-subhead">Canvas — Neutrals</p>
+      <div class="ds-swatches">
+        <article class="ds-swatch"><div class="ds-swatch__color" style="background:#F6F3EC"></div><div class="ds-swatch__body"><p class="ds-swatch__name">Bone</p><p class="ds-swatch__hex">#F6F3EC</p><span class="ds-swatch__role">Primary canvas</span></div></article>
+        <article class="ds-swatch"><div class="ds-swatch__color" style="background:#FBFAF6"></div><div class="ds-swatch__body"><p class="ds-swatch__name">Bone Soft</p><p class="ds-swatch__hex">#FBFAF6</p><span class="ds-swatch__role">Editorial surfaces</span></div></article>
+        <article class="ds-swatch"><div class="ds-swatch__color" style="background:#ECE8DE"></div><div class="ds-swatch__body"><p class="ds-swatch__name">Stone 100</p><p class="ds-swatch__hex">#ECE8DE</p><span class="ds-swatch__role">Dividers · Frames</span></div></article>
+        <article class="ds-swatch"><div class="ds-swatch__color" style="background:#7E7868"></div><div class="ds-swatch__body"><p class="ds-swatch__name">Stone 500</p><p class="ds-swatch__hex">#7E7868</p><span class="ds-swatch__role">Print caption</span></div></article>
+      </div>
+
+      <p class="ds-subhead">Accents — Metallic</p>
+      <div class="ds-swatches" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr));">
+        <article class="ds-swatch"><div class="ds-swatch__color" style="background:#C9CDD3"></div><div class="ds-swatch__body"><p class="ds-swatch__name">Platinum</p><p class="ds-swatch__hex">#C9CDD3</p><span class="ds-swatch__role">Cool metallic accent</span></div></article>
+        <article class="ds-swatch"><div class="ds-swatch__color" style="background:#B89E68"></div><div class="ds-swatch__body"><p class="ds-swatch__name">Gilt</p><p class="ds-swatch__hex">#B89E68</p><span class="ds-swatch__role">Reserved warm accent</span></div></article>
+      </div>
+
+      <p class="ds-subhead">Usage</p>
+      <pre class="ds-code">/* Apply tokens, never raw hex */
+.color-card { background: var(--l7-navy-900); color: var(--l7-bone); }
+.color-card__accent { color: var(--l7-platinum); }
+.color-card__cta:hover { background: var(--l7-navy-700); }</pre>
+    </div>
+  </section>
+
+  <!-- ─── 03 · Type ─── -->
+  <section id="type" class="ds-section">
+    <div class="l7-container">
+      <header class="ds-section__head l7-reveal">
+        <div><p class="ds-section__index">03 / Type</p></div>
+        <div>
+          <h2 class="ds-section__title">Typography.</h2>
+          <p class="ds-section__desc">
+            A pairing of <strong>Cormorant Garamond</strong> — a contemporary Garamond
+            cut, used in light & italic for display — with <strong>Inter</strong> in
+            its regular and medium weights for interface and body. Numerals and
+            references are set in <strong>JetBrains Mono</strong>.
+          </p>
+        </div>
+      </header>
+
+      <div class="ds-type">
+        <div class="ds-type__meta"><strong>Display · D1</strong>Cormorant Garamond · 300 · 96/96 · −0.02em</div>
+        <p class="ds-type__specimen" style="font-family:var(--l7-font-display);font-weight:300;font-size:clamp(2.5rem,6vw,5rem);letter-spacing:-0.02em;line-height:1;">The considered hour.</p>
+      </div>
+      <div class="ds-type">
+        <div class="ds-type__meta"><strong>Heading · H1</strong>Cormorant Garamond · 300 · 68/72 · −0.02em</div>
+        <p class="ds-type__specimen l7-h1">A maison of seven.</p>
+      </div>
+      <div class="ds-type">
+        <div class="ds-type__meta"><strong>Heading · H2</strong>Cormorant Garamond · 300 · 48/54 · −0.01em</div>
+        <p class="ds-type__specimen l7-h2">In Geneva, since 2019.</p>
+      </div>
+      <div class="ds-type">
+        <div class="ds-type__meta"><strong>Heading · H3</strong>Cormorant Garamond · 400 · 28/34</div>
+        <p class="ds-type__specimen l7-h3">Calibre L7·M1</p>
+      </div>
+      <div class="ds-type">
+        <div class="ds-type__meta"><strong>Lede</strong>Cormorant Garamond · 300 italic · 22/30</div>
+        <p class="ds-type__specimen l7-lede" style="font-style:italic;">A study in restraint, measured in fractions of a millimetre.</p>
+      </div>
+      <div class="ds-type">
+        <div class="ds-type__meta"><strong>Body</strong>Inter · 400 · 16/26</div>
+        <p class="ds-type__specimen l7-body" style="font-family:var(--l7-font-body);font-size:1rem;line-height:1.6;max-width:50ch;">
+          Longitude 7 designs limited-production timepieces at the intersection of celestial
+          precision and quiet form. Each reference is built once, kept always.
+        </p>
+      </div>
+      <div class="ds-type">
+        <div class="ds-type__meta"><strong>Eyebrow</strong>Inter · 500 · 11/16 · 0.24em uppercase</div>
+        <p class="ds-type__specimen l7-eyebrow">Maison de Haute Horlogerie · Genève</p>
+      </div>
+      <div class="ds-type">
+        <div class="ds-type__meta"><strong>Mono</strong>JetBrains Mono · 400 · 13/22 · 0.02em</div>
+        <p class="ds-type__specimen l7-mono">REF. L7-001 · 46°12′05″N — 06°09′17″E</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── 04 · Spacing ─── -->
+  <section id="space" class="ds-section">
+    <div class="l7-container">
+      <header class="ds-section__head l7-reveal">
+        <div><p class="ds-section__index">04 / Space</p></div>
+        <div>
+          <h2 class="ds-section__title">Spacing & grid.</h2>
+          <p class="ds-section__desc">
+            An 8pt base scale, exposed as <code class="l7-mono">--l7-space-{n}</code>. Layouts
+            are built within a fluid container capped at 1320px with a clamped gutter.
+          </p>
+        </div>
+      </header>
+
+      <div class="ds-spacing">
+        <div class="ds-spacing__row"><span class="ds-spacing__token">space-1</span><span class="ds-spacing__val">4 px</span><span class="ds-spacing__bar" style="width:4px;"></span></div>
+        <div class="ds-spacing__row"><span class="ds-spacing__token">space-2</span><span class="ds-spacing__val">8 px</span><span class="ds-spacing__bar" style="width:8px;"></span></div>
+        <div class="ds-spacing__row"><span class="ds-spacing__token">space-3</span><span class="ds-spacing__val">12 px</span><span class="ds-spacing__bar" style="width:12px;"></span></div>
+        <div class="ds-spacing__row"><span class="ds-spacing__token">space-4</span><span class="ds-spacing__val">16 px</span><span class="ds-spacing__bar" style="width:16px;"></span></div>
+        <div class="ds-spacing__row"><span class="ds-spacing__token">space-5</span><span class="ds-spacing__val">24 px</span><span class="ds-spacing__bar" style="width:24px;"></span></div>
+        <div class="ds-spacing__row"><span class="ds-spacing__token">space-6</span><span class="ds-spacing__val">32 px</span><span class="ds-spacing__bar" style="width:32px;"></span></div>
+        <div class="ds-spacing__row"><span class="ds-spacing__token">space-7</span><span class="ds-spacing__val">48 px</span><span class="ds-spacing__bar" style="width:48px;"></span></div>
+        <div class="ds-spacing__row"><span class="ds-spacing__token">space-8</span><span class="ds-spacing__val">64 px</span><span class="ds-spacing__bar" style="width:64px;"></span></div>
+        <div class="ds-spacing__row"><span class="ds-spacing__token">space-9</span><span class="ds-spacing__val">96 px</span><span class="ds-spacing__bar" style="width:96px;"></span></div>
+        <div class="ds-spacing__row"><span class="ds-spacing__token">space-10</span><span class="ds-spacing__val">128 px</span><span class="ds-spacing__bar" style="width:128px;"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── 05 · Components ─── -->
+  <section id="components" class="ds-section">
+    <div class="l7-container">
+      <header class="ds-section__head l7-reveal">
+        <div><p class="ds-section__index">05 / Components</p></div>
+        <div>
+          <h2 class="ds-section__title">Components.</h2>
+          <p class="ds-section__desc">Reference implementations of the core interface elements used across the brand surfaces.</p>
+        </div>
+      </header>
+
+      <p class="ds-subhead">Buttons</p>
+      <div class="ds-preview">
+        <button class="l7-btn l7-btn--primary">Primary action <span class="l7-btn__arrow">→</span></button>
+        <button class="l7-btn l7-btn--ghost">Ghost action</button>
+        <a class="l7-watch-card__cta" href="#">Inline link</a>
+      </div>
+      <div class="ds-preview ds-preview--dark" style="margin-top:.75rem;">
+        <button class="l7-btn l7-btn--inverse">Inverse action <span class="l7-btn__arrow">→</span></button>
+      </div>
+      <pre class="ds-code">&lt;button class="l7-btn l7-btn--primary"&gt;Primary action&lt;/button&gt;
+&lt;button class="l7-btn l7-btn--ghost"&gt;Ghost action&lt;/button&gt;
+&lt;button class="l7-btn l7-btn--inverse"&gt;Inverse action&lt;/button&gt;</pre>
+
+      <p class="ds-subhead">Eyebrow + index pair</p>
+      <div class="ds-preview ds-preview--col" style="gap:.75rem;">
+        <div style="display:flex;align-items:baseline;gap:.75rem;">
+          <span class="l7-mono" style="color:var(--l7-text-subtle);">N° 02</span>
+          <span class="l7-eyebrow">The Movement</span>
+        </div>
+        <p class="l7-h2" style="max-width:24ch;margin:0;">Calibre L7·M1 — every bridge drawn, finished and assembled in-house.</p>
+      </div>
+
+      <p class="ds-subhead">Watch card</p>
+      <div class="ds-preview">
+        <article class="l7-watch-card" style="max-width:320px;width:100%;background:var(--l7-bone);">
+          <div class="l7-watch-card__visual l7-watch-card__visual--ink">
+            <span class="l7-watch-card__tag">Ref. L7-001</span>
+            <svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" fill="none">
+              <circle cx="120" cy="120" r="92" fill="#14264A"/>
+              <circle cx="120" cy="120" r="92" stroke="rgba(246,243,236,0.08)"/>
+              <text x="120" y="98" text-anchor="middle" fill="#F6F3EC"
+                    font-family="'Cormorant Garamond', serif" font-style="italic" font-size="10" letter-spacing="2">Meridian</text>
+              <line x1="120" y1="120" x2="120" y2="62" stroke="#F6F3EC" stroke-width="1.8" stroke-linecap="round"/>
+              <line x1="120" y1="120" x2="156" y2="120" stroke="#F6F3EC" stroke-width="1.4" stroke-linecap="round"/>
+              <circle cx="120" cy="120" r="2.4" fill="#B89E68"/>
+            </svg>
+          </div>
+          <div class="l7-watch-card__body">
+            <p class="l7-watch-card__ref l7-eyebrow">39 mm · Platinum</p>
+            <h3 class="l7-watch-card__title">The Meridian</h3>
+            <div class="l7-watch-card__meta">
+              <span class="l7-watch-card__price">On enquiry</span>
+              <a href="#" class="l7-watch-card__cta">Discover</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="ds-subhead">Iconography</p>
+      <div class="ds-icons">
+        <div class="ds-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span>time</span>
+        </div>
+        <div class="ds-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18"/></svg>
+          <span>longitude</span>
+        </div>
+        <div class="ds-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 20l8-16 8 16"/></svg>
+          <span>movement</span>
+        </div>
+        <div class="ds-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="4" width="16" height="16"/><path d="M4 9h16M9 4v16"/></svg>
+          <span>archive</span>
+        </div>
+        <div class="ds-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 12c4-7 14-7 18 0-4 7-14 7-18 0z"/><circle cx="12" cy="12" r="3"/></svg>
+          <span>atelier</span>
+        </div>
+        <div class="ds-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M21 12a9 9 0 1 1-9-9c0 5 4 9 9 9z"/></svg>
+          <span>nocturne</span>
+        </div>
+        <div class="ds-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></svg>
+          <span>solstice</span>
+        </div>
+        <div class="ds-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 17l6-9 4 6 6-9"/></svg>
+          <span>chrono</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── 06 · Motion ─── -->
+  <section id="motion" class="ds-section">
+    <div class="l7-container">
+      <header class="ds-section__head l7-reveal">
+        <div><p class="ds-section__index">06 / Motion</p></div>
+        <div>
+          <h2 class="ds-section__title">Motion.</h2>
+          <p class="ds-section__desc">
+            Motion at Longitude 7 is patient. Easing curves favour the cinematic
+            <code class="l7-mono">ease-out</code>, durations are deliberately slow,
+            and motion is always purposeful — never decorative.
+          </p>
+        </div>
+      </header>
+
+      <div class="ds-motion">
+        <article class="ds-motion__card">
+          <h4>Fast · 180 ms</h4>
+          <p>Micro-interactions, hover state shifts, focus rings.</p>
+          <div class="ds-motion__bar" style="--dur:900ms;"></div>
+          <p class="l7-mono" style="margin-top:1rem;color:var(--l7-text-subtle);">--l7-dur-fast</p>
+        </article>
+        <article class="ds-motion__card">
+          <h4>Base · 320 ms</h4>
+          <p>Buttons, cards, navigation state transitions.</p>
+          <div class="ds-motion__bar" style="--dur:1400ms;"></div>
+          <p class="l7-mono" style="margin-top:1rem;color:var(--l7-text-subtle);">--l7-dur-base</p>
+        </article>
+        <article class="ds-motion__card">
+          <h4>Cinematic · 1200 ms</h4>
+          <p>Reveal-on-scroll, hero parallax, editorial transitions.</p>
+          <div class="ds-motion__bar" style="--dur:2600ms;"></div>
+          <p class="l7-mono" style="margin-top:1rem;color:var(--l7-text-subtle);">--l7-dur-cinematic</p>
+        </article>
+      </div>
+
+      <pre class="ds-code" style="margin-top:2rem;">/* Easing tokens */
+--l7-ease-out:    cubic-bezier(0.16, 1, 0.3, 1);   /* preferred */
+--l7-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);  /* symmetrical transitions */</pre>
+    </div>
+  </section>
+
+  <!-- ─── 07 · Voice ─── -->
+  <section id="voice" class="ds-section" style="border-bottom:0;">
+    <div class="l7-container">
+      <header class="ds-section__head l7-reveal">
+        <div><p class="ds-section__index">07 / Voice</p></div>
+        <div>
+          <h2 class="ds-section__title">Voice & tone.</h2>
+          <p class="ds-section__desc">
+            We write in measured prose with an editorial cadence. We use precise nouns,
+            specific numbers, and never reach for superlatives the object hasn't earned.
+          </p>
+        </div>
+      </header>
+
+      <div class="ds-voice">
+        <div class="ds-voice__col ds-voice__col--do">
+          <h4>Voice — do</h4>
+          <ul>
+            <li>"Built once, kept always."</li>
+            <li>"Limited to seventeen numbered pieces."</li>
+            <li>"Twin barrels in series, 84-hour reserve."</li>
+            <li>"Acquisition is, by design, by invitation."</li>
+          </ul>
+        </div>
+        <div class="ds-voice__col ds-voice__col--dont">
+          <h4>Voice — don't</h4>
+          <ul>
+            <li>"The most luxurious watch ever made."</li>
+            <li>"Buy now — limited stock available!"</li>
+            <li>"Game-changing innovation in horology."</li>
+            <li>"Click here to learn more."</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="ds-subhead" style="margin-top:3rem;">Editorial conventions</p>
+      <ul class="l7-body" style="max-width:60ch;color:var(--l7-text-muted);line-height:1.9;">
+        <li>References are typeset as <code class="l7-mono">L7-001</code>, never "L7 001".</li>
+        <li>Years are set in Roman numerals on prestige surfaces (<em>MMXIX</em>), Arabic otherwise.</li>
+        <li>Use the en-dash, never the hyphen, for ranges. Use the typographic apostrophe.</li>
+        <li>Currency is never displayed on primary surfaces — pricing is "On enquiry".</li>
+        <li>French marginalia and city names are kept in French (<em>Genève · Suisse</em>).</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="l7-footer">
+  <div class="l7-container">
+    <div class="l7-footer__grid">
+      <div class="l7-footer__brand">
+        <a href="./index.html" class="l7-wordmark" style="color:var(--l7-bone);">
+          <span>Longitude</span><span class="l7-wordmark__numeral" style="color:var(--l7-platinum);">7</span>
+        </a>
+        <p>Design system v1.0 · Maintained by the Atelier. For internal use by L7 designers, engineers and editorial collaborators.</p>
+      </div>
+      <div class="l7-footer__group">
+        <h4>Sections</h4>
+        <ul>
+          <li><a href="#brand">Brand</a></li>
+          <li><a href="#color">Color</a></li>
+          <li><a href="#type">Type</a></li>
+          <li><a href="#components">Components</a></li>
+        </ul>
+      </div>
+      <div class="l7-footer__group">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="./assets/css/tokens.css">tokens.css</a></li>
+          <li><a href="./assets/css/styles.css">styles.css</a></li>
+          <li><a href="./assets/css/design-system.css">design-system.css</a></li>
+          <li><a href="./index.html">Marketing site</a></li>
+        </ul>
+      </div>
+      <div class="l7-footer__group">
+        <h4>Custodian</h4>
+        <ul>
+          <li>Atelier L7 · Brand</li>
+          <li>design@longitude-7.ch</li>
+          <li>Last revised 2026-05</li>
+        </ul>
+      </div>
+    </div>
+    <div class="l7-footer__bottom">
+      <span>© <span data-year>2026</span> Longitude 7 SA · Design System v1.0</span>
+      <span>46°12′ N — 06°09′ E</span>
+    </div>
+  </div>
+</footer>
+
+<script src="./assets/js/main.js" defer></script>
+</body>
+</html>

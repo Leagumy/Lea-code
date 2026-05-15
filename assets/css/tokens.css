@@ -1,0 +1,125 @@
+/* Longitude 7 — Design Tokens */
+
+:root {
+  /* Color — Primary palette */
+  --l7-ink:           #0A1428;   /* near-black navy, primary surface text */
+  --l7-navy-900:      #0E1B36;   /* deepest navy */
+  --l7-navy-800:      #14264A;
+  --l7-navy-700:      #1B335F;
+  --l7-navy-600:      #234077;
+  --l7-navy-500:      #2E4F8E;   /* signature navy */
+  --l7-navy-400:      #4A6BA8;
+  --l7-navy-300:      #7B95C3;
+  --l7-navy-200:      #B6C5DC;
+  --l7-navy-100:      #DCE4F0;
+  --l7-navy-050:      #EEF2F8;
+
+  /* Color — Neutrals */
+  --l7-bone:          #F6F3EC;   /* warm off-white, primary canvas */
+  --l7-bone-soft:     #FBFAF6;
+  --l7-stone-100:     #ECE8DE;
+  --l7-stone-300:     #BBB4A4;
+  --l7-stone-500:     #7E7868;
+  --l7-stone-700:     #4A4638;
+
+  /* Color — Accent */
+  --l7-platinum:      #C9CDD3;   /* metallic cool */
+  --l7-gilt:          #B89E68;   /* restrained warm metallic */
+
+  /* Color — Semantic surfaces */
+  --l7-bg:            var(--l7-bone);
+  --l7-bg-inverse:    var(--l7-navy-900);
+  --l7-surface:       #FFFFFF;
+  --l7-surface-alt:   var(--l7-bone-soft);
+  --l7-border:        rgba(10, 20, 40, 0.10);
+  --l7-border-strong: rgba(10, 20, 40, 0.22);
+  --l7-text:          var(--l7-ink);
+  --l7-text-muted:    rgba(10, 20, 40, 0.62);
+  --l7-text-subtle:   rgba(10, 20, 40, 0.42);
+  --l7-text-inverse:  var(--l7-bone);
+
+  /* Typography — Families */
+  --l7-font-display:  'Cormorant Garamond', 'Didot', 'Times New Roman', serif;
+  --l7-font-body:     'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --l7-font-mono:     'JetBrains Mono', 'IBM Plex Mono', 'Menlo', monospace;
+
+  /* Typography — Scale (modular, ratio ≈ 1.25) */
+  --l7-fs-xs:         0.6875rem;  /* 11px — caps labels */
+  --l7-fs-sm:         0.8125rem;  /* 13px */
+  --l7-fs-base:       1rem;       /* 16px */
+  --l7-fs-md:         1.125rem;   /* 18px */
+  --l7-fs-lg:         1.375rem;   /* 22px */
+  --l7-fs-xl:         1.75rem;    /* 28px */
+  --l7-fs-2xl:        2.25rem;    /* 36px */
+  --l7-fs-3xl:        3rem;       /* 48px */
+  --l7-fs-4xl:        4.25rem;    /* 68px */
+  --l7-fs-5xl:        6rem;       /* 96px */
+  --l7-fs-display:    clamp(3.5rem, 9vw, 8.5rem);
+
+  /* Typography — Weights & spacing */
+  --l7-fw-light:      300;
+  --l7-fw-regular:    400;
+  --l7-fw-medium:     500;
+  --l7-fw-semibold:   600;
+
+  --l7-tracking-tight:    -0.02em;
+  --l7-tracking-snug:     -0.01em;
+  --l7-tracking-normal:   0;
+  --l7-tracking-wide:     0.08em;
+  --l7-tracking-widest:   0.24em;
+
+  --l7-leading-tight:     1.05;
+  --l7-leading-snug:      1.2;
+  --l7-leading-normal:    1.55;
+  --l7-leading-relaxed:   1.75;
+
+  /* Layout — Spatial scale (8pt grid) */
+  --l7-space-1:       0.25rem;
+  --l7-space-2:       0.5rem;
+  --l7-space-3:       0.75rem;
+  --l7-space-4:       1rem;
+  --l7-space-5:       1.5rem;
+  --l7-space-6:       2rem;
+  --l7-space-7:       3rem;
+  --l7-space-8:       4rem;
+  --l7-space-9:       6rem;
+  --l7-space-10:      8rem;
+  --l7-space-11:      12rem;
+
+  /* Layout — Container & grid */
+  --l7-container:     min(1320px, 92vw);
+  --l7-gutter:        clamp(1rem, 2.4vw, 2rem);
+
+  /* Radius — kept restrained */
+  --l7-radius-none:   0;
+  --l7-radius-xs:     2px;
+  --l7-radius-sm:     4px;
+  --l7-radius-md:     8px;
+  --l7-radius-pill:   999px;
+
+  /* Elevation */
+  --l7-shadow-xs:     0 1px 0 rgba(10, 20, 40, 0.04);
+  --l7-shadow-sm:     0 2px 8px rgba(10, 20, 40, 0.06);
+  --l7-shadow-md:     0 12px 32px rgba(10, 20, 40, 0.10);
+  --l7-shadow-lg:     0 28px 64px rgba(10, 20, 40, 0.18);
+
+  /* Motion */
+  --l7-ease-out:      cubic-bezier(0.16, 1, 0.3, 1);
+  --l7-ease-in-out:   cubic-bezier(0.65, 0, 0.35, 1);
+  --l7-dur-fast:      180ms;
+  --l7-dur-base:      320ms;
+  --l7-dur-slow:      640ms;
+  --l7-dur-cinematic: 1200ms;
+}
+
+/* Dark inverse — for sections-on-navy */
+.l7-inverse {
+  --l7-bg:            var(--l7-navy-900);
+  --l7-surface:       var(--l7-navy-800);
+  --l7-surface-alt:   var(--l7-navy-700);
+  --l7-text:          var(--l7-bone);
+  --l7-text-muted:    rgba(246, 243, 236, 0.66);
+  --l7-text-subtle:   rgba(246, 243, 236, 0.42);
+  --l7-border:        rgba(246, 243, 236, 0.12);
+  --l7-border-strong: rgba(246, 243, 236, 0.28);
+}
