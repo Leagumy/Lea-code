@@ -5,9 +5,9 @@ import { HeroScrub } from "@/components/ui/hero-scrub";
 export function LongitudeHero() {
   return (
     <HeroScrub
-      frameCount={300}
+      frameCount={60}
       frameUrl={(i) =>
-        `https://raw.githubusercontent.com/duthiljean/ferrari-hero-demo/main/${String(i + 1).padStart(4, "0")}.webp`
+        `/frames/${String(i + 1).padStart(4, "0")}.webp`
       }
       titleTop="Longitude"
       titleBottom="Seven"
