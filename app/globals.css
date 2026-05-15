@@ -1,0 +1,92 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Tailwind v4 theme — exposes CSS variables defined in :root as theme tokens
+   (e.g. text-mega, font-display, bg-color-primary, ease-out-expo). */
+@theme inline {
+  --ease-out-back: var(--ease-out-back);
+  --ease-out-expo: var(--ease-out-expo);
+  --transition-slow: var(--transition-slow);
+  --transition-medium: var(--transition-medium);
+  --transition-fast: var(--transition-fast);
+  --panel-padding: var(--panel-padding);
+  --space-12: var(--space-12);
+  --space-10: var(--space-10);
+  --space-8: var(--space-8);
+  --space-6: var(--space-6);
+  --space-5: var(--space-5);
+  --space-4: var(--space-4);
+  --space-3: var(--space-3);
+  --space-2: var(--space-2);
+  --space-1: var(--space-1);
+  --text-mega: var(--text-mega);
+  --text-3xl: var(--text-3xl);
+  --text-2xl: var(--text-2xl);
+  --text-xl: var(--text-xl);
+  --text-lg: var(--text-lg);
+  --text-base: var(--text-base);
+  --text-sm: var(--text-sm);
+  --text-xs: var(--text-xs);
+  --font-serif: var(--font-serif);
+  --font-display: var(--font-display);
+  --font-primary: var(--font-primary);
+  --color-overlay: var(--color-overlay);
+  --color-border: var(--color-border);
+  --color-text-muted: var(--color-text-muted);
+  --color-text: var(--color-text);
+  --color-accent: var(--color-accent);
+  --color-secondary: var(--color-secondary);
+  --color-primary: var(--color-primary);
+}
+
+:root {
+  /* Brand surface — Longitude 7 navy/bone over the originally-provided palette. */
+  --color-primary: #0a1428;        /* ink */
+  --color-secondary: #14264a;      /* navy 800 */
+  --color-accent: #2e4f8e;         /* navy 500 — signature */
+  --color-text: #f6f3ec;           /* bone */
+  --color-text-muted: rgba(246, 243, 236, 0.7);
+  --color-border: rgba(246, 243, 236, 0.08);
+  --color-overlay: rgba(10, 20, 40, 0.55);
+
+  --font-primary: "Inter", system-ui, sans-serif;
+  --font-display: "Cormorant Garamond", "Boldonse", serif;
+  --font-serif: "EB Garamond", serif;
+
+  --text-xs: 0.7rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.2rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 3rem;
+  --text-mega: clamp(7rem, 15vw, 12rem);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4rem;
+  --space-12: 6rem;
+
+  --panel-padding: 5%;
+
+  --transition-fast: 0.2s ease;
+  --transition-medium: 0.3s ease;
+  --transition-slow: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-back: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+html, body {
+  background: var(--color-primary);
+  color: var(--color-text);
+  font-family: var(--font-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; }
