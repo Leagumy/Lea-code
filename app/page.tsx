@@ -82,6 +82,106 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Movement section */}
+      <section
+        id="movement"
+        className="relative mx-auto flex max-w-6xl flex-col gap-12 px-6 py-32 md:px-10"
+      >
+        <header className="grid items-end gap-8 md:grid-cols-[1fr_2fr] md:gap-16">
+          <div className="flex items-baseline gap-3">
+            <span className="font-mono text-xs tracking-widest text-[var(--color-text-muted)]">N° 02</span>
+            <span className="text-xs uppercase tracking-[0.24em] text-[var(--color-text-muted)]">
+              The Movement
+            </span>
+          </div>
+          <h2
+            className="m-0 max-w-[22ch] font-[var(--font-display)] font-light leading-tight"
+            style={{ fontSize: "clamp(2rem, 4vw, 3rem)", letterSpacing: "-0.01em" }}
+          >
+            A manufacture calibre engineered to a tolerance of two seconds per day, finished entirely by hand.
+          </h2>
+        </header>
+
+        <div className="grid gap-6 md:grid-cols-3">
+          {[
+            { label: "Calibre", value: "L7-Cal.01", detail: "In-house · 27 jewels" },
+            { label: "Power Reserve", value: "72 hours", detail: "Double barrel · manual wind" },
+            { label: "Frequency", value: "4 Hz", detail: "28,800 vph · silicon escapement" },
+          ].map((spec) => (
+            <div
+              key={spec.label}
+              className="border border-[var(--color-border)] bg-[var(--color-secondary)] p-8"
+            >
+              <p className="text-xs uppercase tracking-[0.24em] text-[var(--color-text-muted)]">
+                {spec.label}
+              </p>
+              <p
+                className="mt-4 font-[var(--font-display)] font-normal"
+                style={{ fontSize: "var(--text-xl)" }}
+              >
+                {spec.value}
+              </p>
+              <p className="mt-2 text-sm text-[var(--color-text-muted)]">{spec.detail}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Atelier section */}
+      <section
+        id="atelier"
+        className="relative mx-auto flex max-w-6xl flex-col gap-12 px-6 py-32 md:px-10"
+      >
+        <header className="grid items-end gap-8 md:grid-cols-[1fr_2fr] md:gap-16">
+          <div className="flex items-baseline gap-3">
+            <span className="font-mono text-xs tracking-widest text-[var(--color-text-muted)]">N° 03</span>
+            <span className="text-xs uppercase tracking-[0.24em] text-[var(--color-text-muted)]">
+              The Atelier
+            </span>
+          </div>
+          <h2
+            className="m-0 max-w-[22ch] font-[var(--font-display)] font-light leading-tight"
+            style={{ fontSize: "clamp(2rem, 4vw, 3rem)", letterSpacing: "-0.01em" }}
+          >
+            Twelve watchmakers. One address in Geneva. Every component touched no fewer than four times.
+          </h2>
+        </header>
+
+        <div className="grid gap-6 md:grid-cols-2">
+          {[
+            {
+              title: "Anglage",
+              body: "Each bevelled edge is drawn by hand across Arkansas stone until it holds a single unbroken reflection.",
+            },
+            {
+              title: "Perlage",
+              body: "Circular graining applied to every hidden plate surface — seen only by those who service the watch.",
+            },
+            {
+              title: "Côtes de Genève",
+              body: "Parallel stripes polished at a constant angle across the main plate, a signature of the maison.",
+            },
+            {
+              title: "Dial Printing",
+              body: "Indices applied in three passes of platinum lacquer, dried under controlled humidity between each layer.",
+            },
+          ].map((item) => (
+            <article
+              key={item.title}
+              className="border border-[var(--color-border)] bg-[var(--color-secondary)] p-8"
+            >
+              <h3
+                className="font-[var(--font-display)] font-normal"
+                style={{ fontSize: "var(--text-xl)" }}
+              >
+                {item.title}
+              </h3>
+              <p className="mt-3 text-sm leading-relaxed text-[var(--color-text-muted)]">{item.body}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
       <footer
         id="enquire"
         className="border-t border-[var(--color-border)] px-6 py-12 text-xs uppercase tracking-[0.18em] text-[var(--color-text-muted)] md:px-10"
